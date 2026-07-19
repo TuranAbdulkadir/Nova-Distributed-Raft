@@ -1,0 +1,12 @@
+# Binaries
+bin/
+nova-raft
+*.exe
+
+# Go workspace
+go.work
+go.work.sum
+
+# IDEs
+.idea/
+.vscode/
